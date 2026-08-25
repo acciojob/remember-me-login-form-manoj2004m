@@ -1,16 +1,50 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+   <div class="flex flex-col justify-center items-center h-screen">
 
+    <h1 class="text-3xl font-bold mb-6">Login Form</h1>
+
+
+    <form id="loginForm" class="flex flex-col gap-4">
+
+    <input type="text"
+    id="username"
+    placeholder="Username"
+    class="border px-3 py-3 rounded">
+
+     <input type="password"
+     id="password"
+     placeholder="Password"
+     class="border px-3 py-2 rounded" >
+     
+     <label >
+        <input type="checkbox" name="" id="checkbox">
+        Remember me.
+     </label>
+
+      <input type="submit" name="" id="submit" value="Submit" class="bg-blue-500 text-white px-4 py-2 rounded cursor-pointer">
+
+
+    </form>
+
+    <button id="existing" class="mt-4 bg-green-500 text-white px-4 py-2 rounded hidden">Login as existing user</button>
+
+
+
+   </div>
+
+
+	<script type="text/javascript" src="./script.js">
+
+
+   
 </body>
-
 </html>
